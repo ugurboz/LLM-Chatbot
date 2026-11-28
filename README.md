@@ -46,5 +46,5 @@ LLM-Chatbot
 
 ## 📌 Not
 
-Bu proje öğrenme ve deneme amaçlı geliştirilmiştir.# LLM-Chatbot
+Bu proje öğrenme ve deneme amaçlı geliştirilmiştir.
 
